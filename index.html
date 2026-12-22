@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adnin Devit Chandra</title>
+<meta name="description" content="Engineering manager and tech lead for payments and finance systems. Go, AWS, reconciliation, ERP integration and AI-assisted engineering.">
+<meta property="og:title" content="Adnin Devit Chandra, engineering manager and tech lead">
+<meta property="og:description" content="I build payment and finance systems where the numbers match.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2433a6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%232433a6'/%3E%3Crect x='5' y='6' width='13' height='18' fill='%23fff'/%3E%3Crect x='10' y='8' width='13' height='18' fill='%23f9bccb'/%3E%3Crect x='15' y='10' width='13' height='18' fill='%23fbe07a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero band">
+  <nav aria-label="Main">
+    <a class="name" href="#top" id="top">Adnin Devit Chandra</a>
+    <div>
+      <a href="#results">Results</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="intro">
+    <h1>I build payment and finance systems where the numbers match.</h1>
+    <div>
+      <p>I'm an engineering manager and tech lead with 14 years in engineering, 12 of them in payments and e-commerce. Most recently I led 9 engineers on a platform that processed hundreds of billions of IDR every month.</p>
+      <p class="links"><a class="btn" href="mailto:adnindevit@gmail.com">Email me</a><a href="https://www.linkedin.com/in/adnindevit/">LinkedIn</a><a href="https://github.com/chandrafortuna">GitHub</a></p>
+    </div>
+  </div>
+
+  <section class="match" aria-labelledby="match-title">
+    <div class="match-head">
+      <h2 id="match-title">One payment, three records</h2>
+      <p>Pick an order to see if they agree. Sample data, amounts in IDR.</p>
+    </div>
+    <div class="picker" id="picker" role="group" aria-label="Orders"></div>
+    <div class="slips" id="slips">
+      <article class="slip order"><h3>Order</h3><p class="amt" id="a-order">572,200</p><p class="ref" id="r-order">ORD-48206</p></article>
+      <article class="slip gateway"><h3>Gateway</h3><p class="amt" id="a-gateway">527,200</p><p class="ref" id="r-gateway">Fee 9,490</p></article>
+      <article class="slip bank"><h3>Bank</h3><p class="amt" id="a-bank">517,710</p><p class="ref" id="r-bank">After fee</p></article>
+    </div>
+    <div class="verdict" id="verdict" aria-live="polite">
+      <strong id="v-title">Amount mismatch</strong>
+      <span id="v-text">The gateway captured 45,000 less than the order. Check for a partial capture or a discount applied after payment.</span>
+    </div>
+  </section>
+</header>
+
+<main id="main">
+<section class="band" id="results">
+  <h2>Results from my last role</h2>
+  <p class="lead">I spent six years at an Indonesian social-commerce platform, first as staff engineer, then as engineering manager for payment, finance and logistics systems.</p>
+
+  <div class="case">
+    <p class="fig">1 day<span>to 1 hour at most</span></p>
+    <div>
+      <h3>Payment reconciliation went down to an hour or less</h3>
+      <p>We automated matching across payment gateways, bank settlements and internal orders. Then we extended it to the shipping bills of 16 couriers, covering millions of shipments. It flagged billing mismatches on about 5% of them.</p>
+    </div>
+  </div>
+  <div class="case">
+    <p class="fig">99%+<span>payment success rate</span></p>
+    <div>
+      <h3>When one gateway failed, payments moved to another</h3>
+      <p>We built payment orchestration across five payment gateways. It fell back automatically and picked the gateway with the lowest fee, which also brought gateway costs down.</p>
+    </div>
+  </div>
+  <div class="case">
+    <p class="fig">100%<span>of finance transactions traceable</span></p>
+    <div>
+      <h3>Finance moved off spreadsheets</h3>
+      <p>One finance platform replaced spreadsheet calculations and manual NetSuite uploads. It created invoices automatically and synced NetSuite and Odoo with consistent transaction IDs, so every transaction could be audited.</p>
+    </div>
+  </div>
+  <div class="case">
+    <p class="fig">9<span>engineers led</span></p>
+    <div>
+      <h3>AI became part of how the team worked</h3>
+      <p>The team's standard development process ran on a shared project template with Claude and MCP. AI helped with iteration planning, reviewed requirement and design documents, and helped analyze issues. I used the same template to ship simple features and fix bugs myself.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band pink" id="projects">
+  <h2>Projects</h2>
+  <p class="lead">My own work, outside my employment.</p>
+  <div class="projects">
+    <article class="wide">
+      <a class="shot" href="img/settlement.jpg"><img src="img/settlement.jpg" width="1248" height="533" alt="Transaction list filtered to exceptions, with a side panel comparing the order, gateway and bank records for one order"></a>
+      <div>
+        <h3>Settlement reconciliation dashboard</h3>
+        <p class="tag">Design mockup, fictional data</p>
+        <p>Matches orders, gateway settlements and bank credits. A finance user opens one transaction, compares the three records, reads a suggested action and marks it as resolved.</p>
+      </div>
+    </article>
+    <article class="wide">
+      <a class="shot" href="img/courier.jpg"><img src="img/courier.jpg" width="1248" height="532" loading="lazy" alt="Shipment list showing shipping, insurance and tax differences, with a side panel explaining a duplicate invoice line"></a>
+      <div>
+        <h3>Courier invoice checker</h3>
+        <p class="tag">Design mockup, fictional data</p>
+        <p>Compares shipping fee, insurance and tax for each shipment against the company's own data. It finds extra charges, duplicates and unknown shipments, then builds a dispute list to send to the courier.</p>
+      </div>
+    </article>
+    <article>
+      <a class="shot" href="https://boringwins.my.id"><img src="img/boringwins.jpg" loading="lazy" alt="Isometric office showing the AI agent roles at their desks, grouped by planning, writing, review and publishing"></a>
+      <h3><a href="https://boringwins.my.id">Boring Wins</a></h3>
+      <p class="tag">AI agents, Python, Meta API</p>
+      <p>A social media studio run by 11 AI agent roles, with a human approving every post. It published 48 posts, 19 of them reels, in 25 days on under an hour of human time a day.</p>
+    </article>
+    <article>
+      <a class="shot" href="https://chandrafortuna.github.io/petualangan-elkio/"><img src="img/game.jpg" loading="lazy" alt="Title screen of the 3D game Petualangan Kaka El and Kio"></a>
+      <h3><a href="https://chandrafortuna.github.io/petualangan-elkio/">Petualangan Kaka El &amp; Kio</a></h3>
+      <p class="tag">JavaScript, Three.js</p>
+      <p>A 3D learning adventure in Indonesian for primary school children. It has 10 levels and 19 mini games, plus an island for younger children learning to read. It runs in the browser.</p>
+    </article>
+    <article class="text">
+      <h3>Agentic starter kit</h3>
+      <p class="tag">Shell, Claude Code, private repository</p>
+      <p>One command sets up a coding-agent workflow in a new or existing repository: project rules, skills, test harnesses, security scans and a pull request template. It supports Go, React, Flutter and Cloudflare Workers, so an agent ships changes with tests and a reviewable PR.</p>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <h2>Experience</h2>
+  <ol class="jobs">
+    <li><p class="when">Apr 2024 to Nov 2026</p><div><h3>Engineering Manager, social commerce</h3><p>Led 9 engineers as manager and tech lead, building systems for the Finance, Payments, Logistics, Customer Service and People teams.</p></div></li>
+    <li><p class="when">Sep 2020 to Apr 2024</p><div><h3>Staff Engineer, social commerce</h3><p>Led the Core Payment &amp; Finance team. Rebuilt cart, checkout and vouchers, led the move from a monolith to microservices, and built the wallet and PIN platform and a new product line for mobile credit and data packages.</p></div></li>
+    <li><p class="when">Dec 2018 to Aug 2020</p><div><h3>Software Engineer, luxury e-commerce</h3><p>Built the system that synced listings to 5 marketplaces in Southeast Asia, Australia, New Zealand and the US. Integrated a local payment gateway for Indonesia.</p></div></li>
+    <li><p class="when">May 2016 to Dec 2017</p><div><h3>Backend Engineer, fashion e-commerce</h3><p>Built loyalty points, a mini game and content feeds to bring customers back. Load-tested for thousands of concurrent users.</p></div></li>
+    <li><p class="when">Sep 2014 to Apr 2016</p><div><h3>Software Engineer, luxury e-commerce</h3><p>Integrated a Chinese payment gateway for China and Singapore, built a payment fraud detector, and ran the multi-currency exchange-rate system.</p></div></li>
+    <li><p class="when">Sep 2012 to Aug 2014</p><div><h3>Software Developer, software services</h3><p>Delivered hotel, travel and airline booking systems, and contributed to a consulting project at a large Indonesian bank.</p></div></li>
+  </ol>
+
+  <div class="facts">
+    <div><h3>Payments and finance</h3><p>Gateway integration, payment orchestration, reconciliation, invoicing, NetSuite, Odoo, fraud detection</p></div>
+    <div><h3>Engineering</h3><p>Go, PostgreSQL, MariaDB, ClickHouse, Redis, AWS, SQS, SNS, NSQ, n8n, microservices</p></div>
+    <div><h3>Education</h3><p>Universitas Bina Nusantara, Information Technology, 2013 to 2015</p><p>Politeknik Negeri Bandung, D3 Informatics, 2009 to 2012</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="band yellow" id="contact">
+  <img src="img/adnin.jpg" width="720" height="720" loading="lazy" alt="Adnin standing with arms folded above a rocky coast at sunset">
+  <div>
+    <h2>Numbers don't match? Call me in.</h2>
+    <p>I'm always glad to talk about payments architecture, finance automation and engineering leadership, including with teams in Southeast Asia and remote-first companies. I'm based in Indonesia and work in Indonesian and English.</p>
+    <p class="mail"><a href="mailto:adnindevit@gmail.com">adnindevit@gmail.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/adnindevit/">LinkedIn</a><a href="https://github.com/chandrafortuna">GitHub</a><a href="https://www.upwork.com/freelancers/~01d2a5149e5ded294e">Upwork</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
