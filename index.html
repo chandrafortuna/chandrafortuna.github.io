@@ -92,8 +92,16 @@
 
 <section class="band pink" id="projects">
   <h2>Projects</h2>
-  <p class="lead">My own work, outside my employment.</p>
+  <p class="lead">Things I designed and built.</p>
   <div class="projects">
+    <article class="wide">
+      <a class="shot" href="img/etl.jpg"><img src="img/etl.jpg" width="1280" height="720" alt="Job page of the ETL service showing the latest run's row counts and a lookup of one record's version history"></a>
+      <div>
+        <h3>ETL service with change history</h3>
+        <p class="tag">Working MVP. Go, React, TypeScript, PostgreSQL, ClickHouse</p>
+        <p>Loads MariaDB and PostgreSQL tables, spreadsheets and Google Sheets into PostgreSQL or ClickHouse on a schedule. It keeps every earlier version of a record, so you can see what changed, when, and which run changed it. Jobs are set up in a five-step wizard, with no code.</p>
+      </div>
+    </article>
     <article class="wide">
       <a class="shot" href="img/settlement.jpg"><img src="img/settlement.jpg" width="1248" height="533" alt="Transaction list filtered to exceptions, with a side panel comparing the order, gateway and bank records for one order"></a>
       <div>
